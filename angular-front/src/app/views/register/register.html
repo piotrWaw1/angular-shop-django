@@ -1,0 +1,20 @@
+<div class="h-screen flex justify-center items-center">
+  <div class="border rounded w-full md:w-100 mx-5 space-y-5 p-5">
+    <h1 class="text-3xl">Register</h1>
+    <form [formGroup]="registerForm" class="flex flex-col" (ngSubmit)="onSubmit()">
+      <div class="flex flex-col">
+        <label for="login">Login</label>
+        <input id="login" type="text" formControlName="username"/>
+      </div>
+      <div class="flex flex-col">
+        <label for="email">E-mail</label>
+        <input id="email" type="text" formControlName="email"/>
+      </div>
+      <div class="flex flex-col">
+        <label for="password">Register</label>
+        <input id="password" type="password" formControlName="password"/>
+      </div>
+      <button type="submit" class="mt-4 border rounded py-1 bg-blue-200">Login</button>
+    </form>
+  </div>
+</div>

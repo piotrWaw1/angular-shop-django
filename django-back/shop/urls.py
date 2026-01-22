@@ -21,11 +21,12 @@ from rest_framework_simplejwt.views import (
     TokenRefreshView,
 )
 
-from auth.views import RegisterView
+from auth.views import RegisterView, UserDataView
 
 urlpatterns = [
     path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
     path('api/register/', RegisterView.as_view(), name='register'),
+    path('api/user/', UserDataView.as_view(), name='user_info'),
     path('admin/', admin.site.urls),
 ]

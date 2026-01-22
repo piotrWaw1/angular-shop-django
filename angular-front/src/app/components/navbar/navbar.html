@@ -1,0 +1,7 @@
+@if(auth.user() === null){
+  <button class="mr-5" routerLink="login">login</button>
+  <button class="mr-5" routerLink="/register">register</button>
+} @else if (auth.user()){
+  <button (click)="logout()">logout</button>
+}
+
